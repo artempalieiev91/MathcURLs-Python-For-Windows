@@ -1,0 +1,19 @@
+{
+  "name": "mathcurls",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^5.6.0",
+    "csv-parser": "^3.2.0",
+    "csv-stringify": "^6.7.0",
+    "csv-writer": "^1.6.0",
+    "puppeteer": "^24.40.0"
+  }
+}
