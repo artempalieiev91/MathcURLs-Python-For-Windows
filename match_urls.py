@@ -1,9 +1,12 @@
 """
 Match URL pairs from input.csv: HTTP redirects (requests), then browser redirects (Playwright).
 
-Запуск:  py -3 match_urls.py
-         py -3 match_urls.py --input input_sample.csv
-         py -3 match_urls.py --limit 50
+Один запуск виконує обидва кроки підряд (HTTP, потім Playwright, якщо є пари для браузера).
+
+  py -3 match_urls.py
+
+Опційно:  py -3 match_urls.py --input my.csv   або   py -3 match_urls.py --limit 50
+
 Перед першим запуском: pip install -r requirements.txt && playwright install chromium
 """
 
